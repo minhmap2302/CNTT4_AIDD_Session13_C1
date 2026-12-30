@@ -1,0 +1,9 @@
+Trích kết quả chạy bằng Chromium trên commit dece20f
+mobile 400 số 9 | Không có phòng nào chứa được 999…999 người. | rộng nội dung 3787 trên khung 390
+API 500 | Không tải được danh sách phòng / Không có phòng nào chứa được người.
+API 500 + abc | Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. / Không tải được danh sách phòng / Không có phòng nào chứa được abc người.
+đổi 16/03 + API 500 | Không tải được danh sách phòng / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai
+B4 mất mạng | Failed to fetch / Không có phòng nào chứa được người.
+B5 chuyển tab, ô còn: ''
+B7 API trả {}: root dài 0 (trắng màn hình)
+API trả [] | Không có phòng nào chứa được người.

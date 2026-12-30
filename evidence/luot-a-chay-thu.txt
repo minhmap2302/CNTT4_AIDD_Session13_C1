@@ -1,0 +1,28 @@
+mở màn, để trống               | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+"8"                            | thẻ: Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+"10"                           | thẻ: Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+"20"                           | thẻ: Phòng Mai | lỗi: - | chữ mờ: -
+"21"                           | thẻ: - | lỗi: - | chữ mờ: Không có phòng nào chứa được 21 người.
+"-1"                           | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"0"                            | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"abc"                          | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"8.5"                          | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"8,5"                          | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"+8"                           | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"８"                            | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"   "                          | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+"008"                          | thẻ: Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+"1e1"                          | thẻ: Phòng Sen, Phòng Trúc, Phòng Mai | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. | chữ mờ: -
+"999999999999"                 | thẻ: - | lỗi: - | chữ mờ: Không có phòng nào chứa được 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999 người.
+8 + đổi ngày 16/03             | thẻ: Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+8 + xoá ngày                   | thẻ: Phòng Trúc, Phòng Mai | lỗi: - | chữ mờ: -
+API 500 (mở màn)               | thẻ: - | lỗi: Không tải được danh sách phòng | chữ mờ: Không có phòng nào chứa được  người.
+API 500 + nhập 8               | thẻ: - | lỗi: Không tải được danh sách phòng | chữ mờ: Không có phòng nào chứa được 8 người.
+API 500 + nhập abc             | thẻ: - | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. // Không tải được danh sách phòng | chữ mờ: Không có phòng nào chứa được abc người.
+API net (mở màn)               | thẻ: - | lỗi: Failed to fetch | chữ mờ: Không có phòng nào chứa được  người.
+API net + nhập 8               | thẻ: - | lỗi: Failed to fetch | chữ mờ: Không có phòng nào chứa được 8 người.
+API net + nhập abc             | thẻ: - | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. // Failed to fetch | chữ mờ: Không có phòng nào chứa được abc người.
+API html (mở màn)              | thẻ: - | lỗi: Unexpected token '<', "<html>" is not valid JSON | chữ mờ: Không có phòng nào chứa được  người.
+API html + nhập 8              | thẻ: - | lỗi: Unexpected token '<', "<html>" is not valid JSON | chữ mờ: Không có phòng nào chứa được 8 người.
+API html + nhập abc            | thẻ: - | lỗi: Số người phải là số nguyên từ 1 trở lên. Đang hiện tất cả phòng. // Unexpected token '<', "<html>" is not valid JSON | chữ mờ: Không có phòng nào chứa được abc người.
+đang có dữ liệu, đổi ngày lỗi 500 | thẻ: Phòng Trúc, Phòng Mai | lỗi: Không tải được danh sách phòng | chữ mờ: -

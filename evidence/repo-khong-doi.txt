@@ -1,0 +1,7 @@
+# Trước hai lượt review: commit, git status (trống = sạch), mã băm toàn bộ tệp
+dece20fad554b36555e55380de29cc46a1736536
+6768d8c627eb76c7737837e082d887b45cc8b8b96cac6278dc76a1e5f3b672de  -
+# Sau hai lượt review
+dece20fad554b36555e55380de29cc46a1736536
+6768d8c627eb76c7737837e082d887b45cc8b8b96cac6278dc76a1e5f3b672de  -
+# cmp hai tệp trên: không khác

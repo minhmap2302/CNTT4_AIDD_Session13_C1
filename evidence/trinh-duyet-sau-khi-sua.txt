@@ -1,0 +1,11 @@
+để trống |  / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 900 trên khung 900
+8 |  / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 900 trên khung 900
+-1 | Số người phải là số nguyên từ 1 trở lên. / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 900 trên khung 900
+abc | Số người phải là số nguyên từ 1 trở lên. / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 900 trên khung 900
+21 |  / Không có phòng nào phù hợp. | rộng nội dung 900 trên khung 900
+mobile -1 | Số người phải là số nguyên từ 1 trở lên. / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 390 trên khung 390
+mobile 400 số 9 |  / Không có phòng nào phù hợp. | rộng nội dung 390 trên khung 390
+API 500 |  / Không tải được danh sách phòng | rộng nội dung 900 trên khung 900
+API 500 + abc | Số người phải là số nguyên từ 1 trở lên. / Không tải được danh sách phòng | rộng nội dung 900 trên khung 900
+15/03 |  / Phòng Sen / 09:00–10:00 đã đặt / Phòng Trúc / 13:30–14:30 đã đặt / Phòng Mai | rộng nội dung 900 trên khung 900
+đổi 16/03 + API 500 |  / Không tải được danh sách phòng | rộng nội dung 900 trên khung 900

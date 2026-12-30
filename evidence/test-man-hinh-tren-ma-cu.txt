@@ -1,0 +1,111 @@
+TAP version 13
+# Subtest: RoomsView
+    # Subtest: filters cards, reports bad input and shows every room again when cleared
+    ok 1 - filters cards, reports bad input and shows every room again when cleared
+      ---
+      duration_ms: 165.93801
+      type: 'test'
+      ...
+    # Subtest: says so when no room is big enough, without echoing the typed number
+    not ok 2 - says so when no room is big enough, without echoing the typed number
+      ---
+      duration_ms: 61.595685
+      type: 'test'
+      location: './tests/rooms-view.test.js:73:3'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly deep-equal:
+        + actual - expected
+        
+          [
+        +   'Không có phòng nào chứa được 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999 người.'
+        -   'Không có phòng nào phù hợp.'
+          ]
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected:
+        0: 'Không có phòng nào phù hợp.'
+      actual:
+        0: 'Không có phòng nào chứa được 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999 người.'
+      operator: 'deepStrictEqual'
+      stack: |-
+        TestContext.<anonymous> (file://./tests/rooms-view.test.js:76:12)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: shows only the Vietnamese load error when the API fails
+    not ok 3 - shows only the Vietnamese load error when the API fails
+      ---
+      duration_ms: 75.375811
+      type: 'test'
+      location: './tests/rooms-view.test.js:79:3'
+      failureType: 'testCodeFailure'
+      error: |-
+        500
+        + actual - expected
+        
+        + [
+        +   'Không có phòng nào chứa được 8 người.'
+        + ]
+        - []
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected:
+      actual:
+        0: 'Không có phòng nào chứa được 8 người.'
+      operator: 'deepStrictEqual'
+      stack: |-
+        TestContext.<anonymous> (file://./tests/rooms-view.test.js:92:14)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: does not keep the previous day on screen when loading the new day fails
+    not ok 4 - does not keep the previous day on screen when loading the new day fails
+      ---
+      duration_ms: 86.837309
+      type: 'test'
+      location: './tests/rooms-view.test.js:96:3'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly deep-equal:
+        + actual - expected
+        
+        + [
+        +   'Phòng Sen',
+        +   'Phòng Trúc'
+        + ]
+        - []
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected:
+      actual:
+        0: 'Phòng Sen'
+        1: 'Phòng Trúc'
+      operator: 'deepStrictEqual'
+      stack: |-
+        TestContext.<anonymous> (file://./tests/rooms-view.test.js:102:12)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Suite.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    1..4
+not ok 1 - RoomsView
+  ---
+  duration_ms: 668.655638
+  type: 'suite'
+  location: './tests/rooms-view.test.js:12:1'
+  failureType: 'subtestsFailed'
+  error: '3 subtests failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..1
+# tests 4
+# suites 1
+# pass 1
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1123.758605
